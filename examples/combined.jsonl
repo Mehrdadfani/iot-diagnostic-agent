@@ -1,0 +1,12 @@
+{"device": "esp32-s3-demo", "ts": 1800000000, "uptime_s": 900, "heap_bytes": 92000, "rssi_dbm": -54, "wifi": true, "mqtt": true, "reset": "power_on"}
+{"device": "esp32-s3-demo", "ts": 1800000010, "uptime_s": 910, "heap_bytes": 85000, "rssi_dbm": -54, "wifi": true, "mqtt": true, "reset": "power_on"}
+{"device": "esp32-s3-demo", "ts": 1800000020, "uptime_s": 920, "heap_bytes": 78000, "rssi_dbm": -54, "wifi": true, "mqtt": true, "reset": "power_on"}
+{"device": "esp32-s3-demo", "ts": 1800000030, "uptime_s": 930, "heap_bytes": 71000, "rssi_dbm": -54, "wifi": true, "mqtt": true, "reset": "power_on"}
+{"device": "esp32-s3-demo", "ts": 1800000040, "uptime_s": 940, "heap_bytes": 64000, "rssi_dbm": -54, "wifi": true, "mqtt": true, "reset": "power_on"}
+{"device": "esp32-s3-demo", "ts": 1800000050, "uptime_s": 950, "heap_bytes": 57000, "rssi_dbm": -54, "wifi": true, "mqtt": true, "reset": "power_on"}
+{"device": "esp32-s3-demo", "ts": 1800000060, "uptime_s": 960, "heap_bytes": 50000, "rssi_dbm": -54, "wifi": true, "mqtt": true, "reset": "power_on"}
+{"device": "esp32-s3-demo", "ts": 1800000070, "uptime_s": 970, "heap_bytes": 43000, "rssi_dbm": -84, "wifi": true, "mqtt": true, "reset": "power_on"}
+{"device": "esp32-s3-demo", "ts": 1800000080, "uptime_s": 980, "heap_bytes": 36000, "rssi_dbm": null, "wifi": false, "mqtt": false, "reset": "power_on"}
+{"device": "esp32-s3-demo", "ts": 1800000090, "uptime_s": 990, "heap_bytes": 29000, "rssi_dbm": -84, "wifi": true, "mqtt": true, "reset": "power_on"}
+{"device": "esp32-s3-demo", "ts": 1800000100, "uptime_s": 1000, "heap_bytes": 22000, "rssi_dbm": null, "wifi": false, "mqtt": false, "reset": "power_on"}
+{"device": "esp32-s3-demo", "ts": 1800000110, "uptime_s": 1010, "heap_bytes": 15000, "rssi_dbm": -84, "wifi": true, "mqtt": true, "reset": "power_on"}

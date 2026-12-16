@@ -1,0 +1,21 @@
+{
+  "device": "esp32-s3-demo",
+  "samples": 12,
+  "start": 1800000000,
+  "end": 1800000110,
+  "status": "findings",
+  "findings": [
+    {
+      "code": "wifi",
+      "ts": 1800000090,
+      "evidence": "3 consecutive samples with Wi-Fi down or RSSI at or below -78 dBm.",
+      "next_check": "Compare disconnect reason codes and RSSI near the access point."
+    },
+    {
+      "code": "memory",
+      "ts": 1800000100,
+      "evidence": "Free heap fell from 50000 to 22000 bytes over 5 samples.",
+      "next_check": "Repeat the workload and trace allocations to check whether memory recovers."
+    }
+  ]
+}
