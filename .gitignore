@@ -1,0 +1,12 @@
+__pycache__/
+*.sqlite*
+.env
+*.pem
+*.key
+capture.jsonl
+
+.venv/
+*.db*
+*.crt
+certs/
+*.p12
